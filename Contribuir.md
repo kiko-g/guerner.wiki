@@ -3,7 +3,7 @@
 1. Ir a https://github.com/kiko-g/guerner e garantir que tem o login feito na conta [guerner2023](https://github.com/guerner2023).
 2. A pasta `src/markdown` tem a maioria de informação a ser alterada. ![folder](https://github.com/kiko-g/guerner/assets/40745490/6966f725-429b-4679-a5e7-5b8f1c914ce9)
 
-3. As pastas [`agriculture`](https://github.com/kiko-g/guerner/tree/master/src/markdown/agriculture), [`construction`](https://github.com/kiko-g/guerner/tree/master/src/markdown/construction) e [`others`](https://github.com/kiko-g/guerner/tree/master/src/markdown/others) contém a informação de **página de produto**.
+3. As pastas [agriculture](https://github.com/kiko-g/guerner/tree/master/src/markdown/agriculture), [construction](https://github.com/kiko-g/guerner/tree/master/src/markdown/construction) e [others](https://github.com/kiko-g/guerner/tree/master/src/markdown/others) contém a informação de **página de produto**.
    - Exemplo: O ficheiro [agriculture/pt/a100.md](https://github.com/kiko-g/guerner/blob/master/src/markdown/agriculture/pt/a100.pt.md?plain=1) controla o [produto a100 em português](https://guerner.vercel.app/products/agriculture/pt-a100).
    - Cada uma destas pastas tem uma subpasta com o prefixo do idoma: `pt` ou `en`.
 4. A pasta [`company`](https://github.com/kiko-g/guerner/tree/master/src/markdown/company) tem os conteúdos dos textos de informação sobre a empresa que estão na [página de apresentação da Guerner](guerner.vercel.app/company).
